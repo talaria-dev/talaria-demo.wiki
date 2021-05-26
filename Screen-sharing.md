@@ -1,0 +1,1 @@
+During the call, in the desktop browsers, the screen can be shared.
