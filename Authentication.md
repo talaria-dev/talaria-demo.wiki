@@ -7,8 +7,8 @@ Quick call tokens (quick_call_token) are used to authenticate people invited to 
 ### Authentication using client token
 
 ```javascript
-sylrtc.init({  
- credentials: { // please enter your given id and token
+tlr.init({  
+ credentials: {
     client_id: 'acme',
     client_token: '01234567890'
   }
@@ -18,8 +18,8 @@ sylrtc.init({
 Or, you can use the configure method:
 
 ```javascript
-sylrtc.configure({  
- credentials: { // please enter your given id and token
+tlr.configure({  
+ credentials: {
     client_id: 'acme',
     client_token: '01234567890'
   }
@@ -29,8 +29,8 @@ sylrtc.configure({
 ### Authentication using auth token
 
 ```javascript
-sylrtc.init({  
- credentials: { // please enter your given id and token
+tlr.init({  
+ credentials: {
     client_id: 'acme',
     auth_token: '01234567890'
   }
@@ -40,8 +40,8 @@ sylrtc.init({
 Or, you can use the configure method:
 
 ```javascript
-sylrtc.configure({  
- credentials: { // please enter your given id and token
+tlr.configure({  
+ credentials: {
     client_id: 'acme',
     auth_token: '01234567890'
   }
@@ -51,8 +51,8 @@ sylrtc.configure({
 ### Authentication using quick call token
 
 ```javascript
-sylrtc.init({  
- credentials: { //
+tlr.init({  
+ credentials: {
     client_id: 'acme',
     quick_call_token: '01234567890'
   }
@@ -62,8 +62,8 @@ sylrtc.init({
 Or, you can use the configure method:
 
 ```javascript
-sylrtc.configure({  
- credentials: { // please enter your given id and token
+tlr.configure({  
+ credentials: {
     client_id: 'acme',
     quick_call_token: '01234567890'
   }
