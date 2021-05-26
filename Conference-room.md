@@ -3,7 +3,7 @@ You can create a conference room and get an access link that you can share with 
 ### Create conference room using UI
 Please note that you need to be connected to the server or to perform configure before you start to create conference room. 
 ```javascript
-sylrtc.configure({
+tlr.configure({
   credentials: {
     client_id: '',
     client_token: ''
@@ -18,13 +18,13 @@ sylrtc.configure({
 And then to open UI dialog
 
 ```javascript
-sylrtc.confRoom.open();
+tlr.confRoom.open();
 ```
 
 ### Create a conference room using code only
 
 ```javascript
-sylrtc.confRoom.create({
+tlr.confRoom.create({
   client_id: '...',
   client_token: '...',
   user: {
@@ -40,13 +40,13 @@ sylrtc.confRoom.create({
 
 ### Get conference rooms list using built-in UI
 ```javascript
-sylrtc.confRoom.openList();
+tlr.confRoom.openList();
 ```
 
 ### Get conference rooms list using code only
 
 ```javascript
-sylrtc.confRoom.getList().then((data) => {
+tlr.confRoom.getList().then((data) => {
   // example of the data object
   // accessible_from: "2021-01-26T10:03:10.000Z"
   // accessible_to: "2021-01-27T10:03:10.000Z"
