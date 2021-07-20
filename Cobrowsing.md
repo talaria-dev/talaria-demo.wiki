@@ -19,4 +19,8 @@ The client can select certain elements from being broadcasted to the agent. This
 
 1. By setting ```enable_cobrowsing_continuity``` to ```false``` (on both sides) prompt dialog will be shown to the client asking if he wants to hide some elements on the screen. If the client chooses to accept, UI will be presented to the client enabling him to point on elements that need to be hidden.
 
-2. If ```enable_cobrowsing_continuity``` is set to ```true``` (default), the user will not have any UI to interact with and this functionality needs to be implemented manually. Implement this by adding the ```.rr-block``` class on an element in the DOM that needs to be hidden from the other side and that's it. Make sure to do this before cobrowsing session is started.   
+2. If ```enable_cobrowsing_continuity``` is set to ```true``` (default), the user will not have any UI to interact with and this functionality needs to be implemented manually. Implement this by adding the ```.rr-block``` class on an element in the DOM that needs to be hidden from the other side and that's it. Make sure to do this before cobrowsing session is started.
+
+### Known issues
+
+On iOS Safari, you can't control another side (being an agent). You can be only be controlled side (client).
