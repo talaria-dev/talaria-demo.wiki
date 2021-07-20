@@ -12,4 +12,11 @@ Cobrowser continuity is enabled by default, and if you want to disable it, set `
 
 ### Cobrowser continuity timeout
 
-```cobrowsing_continuity_timeout``` parameter determines how long (in seconds) the continuity process should wait before canceling auto-reconnect. The default value is 15 and this means that the agent side will try to auto-reconnect the client side for 15 seconds. After that, reconnection will be canceled and an agent will have to send a new request for cobrowsing to the client.  
+```cobrowsing_continuity_timeout``` parameter determines how long (in seconds) the continuity process should wait before canceling auto-reconnect. The default value is 15 and this means that the agent side will try to auto-reconnect the client side for 15 seconds. After that, reconnection will be canceled and an agent will have to send a new request for cobrowsing to the client.
+
+### Hiding elements
+The client can select certain elements from being broadcasted to the agent. This can be achieved in two ways.
+
+1. By setting ```enable_cobrowsing_continuity``` to ```false``` (on both sides) prompt dialog will be shown to the client asking if he wants to hide some elements on the screen. If the client chooses to accept, UI will be presented to the client enabling him to point on elements that need to be hidden.
+
+2. If ```enable_cobrowsing_continuity``` is set to ```true``` (default), the user will not have any UI to interact with and this functionality needs to be implemented manually. Implement this by adding the ```.rr-block``` class on an element in the DOM that needs to be hidden from the other side and that's it. Make sure to do this before cobrowsing session is started.   
