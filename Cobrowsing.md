@@ -23,4 +23,4 @@ The client can select certain elements from being broadcasted to the agent. This
 
 ### Known issues
 
-On iOS Safari, you can't control another side (being an agent). You can be only be controlled side (client).
+On iOS Safari, you can't control another side (being an agent). You can only be controlled side (client).
