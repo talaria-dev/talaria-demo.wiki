@@ -8,5 +8,5 @@ You can open Talaria in a new window and separate it from the main website or an
 
 ### Popup HTML example
 
-You can find an example file here
+You can find an example file [here](https://github.com/talaria-dev/talaria-demo/blob/master/demo/popup.html).
 
