@@ -6,3 +6,7 @@ You can open Talaria in a new window and separate it from the main website or an
 <a href="../popup.html" target="popup" onclick="window.open('../popup.html','popup','width=600,height=500')">Open popup window</a>
 ```
 
+### Popup HTML example
+
+You can find an example file here
+
