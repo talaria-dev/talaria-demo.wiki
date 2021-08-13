@@ -142,5 +142,19 @@ This option is to store chat conversations in the browser's local storage. (defa
 #### chat_message_getter
 A promise that will return messages for the given array of participants. Used when storing conversations on the client's server. (default is ```null```)
 
+#### Passing contacts
+You can pass contacts to the configuration object by adding array of user objects
+```javascript
+tlr.configure({
+  contacts: [{
+    username_prefix: username_prefix,
+    id: user_id,
+    full_name: full_name
+  },
+  //...
+  ]
+})
+```
+
 
 
