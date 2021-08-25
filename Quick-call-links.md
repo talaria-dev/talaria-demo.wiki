@@ -29,7 +29,7 @@ $.get('/api/quick_calling/', {
 Here is an example using tlr client API:
 
 ```javascript
- tlr.quickLinks.createLink(name).then(function(data){  
+ tlr.quickLinks.createLink(invited_person_name).then(function(data){  
       var link_url = data.quick_call_link;
       
  }).catch(error => {console.log(error)});
