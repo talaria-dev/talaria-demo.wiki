@@ -34,9 +34,9 @@ tlr.configure({enable_file_transfer: false});
 ```
 
 #### avatar_path
-Sets the language for the user interface. The default is English (‘en’). Currently available options are English and Serbian Latin (‘sr_Latn’).
+Sets the path to the user avatar. Must be an absolute path.
 ```javascript
-tlr.configure({language:'sr_Latn'});
+tlr.configure({avatar_path:'https://talaria.solutions/images/jondoe.jpg'});
 ```
 
 #### room_name
