@@ -1,5 +1,13 @@
 Configuration of the talaria client can be done using the configure method, or by passing the configuration object to the init method during the initialization. The minimal configuration necessary to be able to connect is specifying user and credentials.
 
+### Displaying current configuration
+
+To show the current configuration you can use the config method.
+
+```javascript
+tlr.config();
+```
+
 ### Configuration options
 
 #### rtc_server
