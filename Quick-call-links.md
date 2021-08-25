@@ -35,7 +35,7 @@ Here is an example using tlr client API:
  }).catch(error => {console.log(error)});
 ```
 
-You can create a landing page for quick call links on your server in order to fully customize the user experience to match your brand. You can get started by copying the “calling.html” page from our demo to your server.
+You can create a landing page for quick call links on your server in order to fully customize the user experience to match your brand. You can get started by copying the “calling.html” page from our demo to your server. See the page [here](https://github.com/talaria-dev/talaria-demo/blob/master/demo/calling.html).
 
 ### Get the list of all quick call links that the user has created using built-in UI
 
