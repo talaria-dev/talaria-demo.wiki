@@ -156,5 +156,14 @@ tlr.configure({
 })
 ```
 
+#### popup
+You can pass popup: true to the configuration object to specify that page from which you are connecting is popup calling page. Read more here.
+
+```javascript
+tlr.configure({
+  popup: true
+})
+```
+
 
 
