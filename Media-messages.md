@@ -51,10 +51,10 @@ tlr.performCall(username, voicemailEmail);
 ```
 It's important that the callback function for 'mediamessageuploaded' event returns a promise and that you resolve that promise returning the custom message to be displayed when all processes are finished.
 
-### Get the list of all media messages using built-in UI
+### Get the list of all media messages the user has recorded using built-in UI
 
 ```javascript
-tlr.avMessages.open();
+tlr.AVMessages.open();
 ```
 
 ### Get the list of all media messages using code only
