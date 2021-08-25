@@ -165,5 +165,34 @@ tlr.configure({
 })
 ```
 
+#### call_continuity_timeout
+You can specify how long, in seconds, should we try to re-connect the call in the case of interruption before giving up (hanging up). Default is 15 seconds.
+
+```javascript
+tlr.configure({
+  call_continuity_timeout: 25
+})
+```
+
+#### enable_cobrowsing_continuity
+
+Whether to enable automatic re-connection of co-browsing session in the case of interruption. It is disabled by default, and if enabled, fields masking on the page by the user will be disabled.
+
+```javascript
+tlr.configure({
+  enable_cobrowsing_continuity: false
+})
+```
+
+#### cobrowsing_continuity_timeout
+
+You can specify how long, in seconds, should we try to re-connect the co-browsing session in the case of interruption before giving up. The default is 15 seconds
+
+```javascript
+tlr.configure({
+  cobrowsing_continuity_timeout: 25
+})
+```
+
 
 
