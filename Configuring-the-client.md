@@ -17,6 +17,28 @@ Sets the language for the user interface. The default is English (‘en’). Cur
 tlr.configure({language:'sr_Latn'});
 ```
 
+#### i18n
+Sets the copy for the user interface. It can be used to override specific default strings, or even to add complete translation of UI in a new language.
+
+```javascript
+tlr.configure({i18n:
+{message_uploaded: "Your message is ready, here is the message link that you can send to the message recipient.",
+processing_message: "Processing your message, please wait..."}
+});
+```
+
+#### enable_file_transfer
+Whether or not to enable file transfer between the peers. Read more here.
+```javascript
+tlr.configure({enable_file_transfer: false});
+```
+
+#### avatar_path
+Sets the language for the user interface. The default is English (‘en’). Currently available options are English and Serbian Latin (‘sr_Latn’).
+```javascript
+tlr.configure({language:'sr_Latn'});
+```
+
 #### room_name
 Set the name of the room to join. By default, if room_name is not specified, all the users connecting with some client_id, e.g. “acme” are placed into the room “acme”. If you specify room_name “myroom”, and use the aforementioned client_id, your user will join the room “acme-myroom”. See “Rooms and how to use them” below for more info.
 ```javascript
