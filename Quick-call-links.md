@@ -31,20 +31,10 @@ Here is an example suing REST API:
 ```javascript
  tlr.quickLinks.createLink(name).then(function(data){  
       var link_url = data.quick_call_link;
-      var link ='<a href="'+link_url+'" target="_blank">Click here to call support agent!</a>'
-      navigator.clipboard.writeText(link).then(function() {
-        tlr.notify({
-          icon: 'refresh',
-          icon_color: 'green',
-          message: 'Quick Call Link Copied to Clipboard!',
-          autohide: true
-        });
-      }, function() {
-        console.log('error copying quick call link!');
-      });
+      
     
     }).catch(error => {console.log(error)});
-'''
+```
 
 You can create a landing page for quick call links on your server in order to fully customize the user experience to match your brand. You can get started by copying the “calling.html” page from our demo to your server.
 
