@@ -37,13 +37,13 @@ Here is an example using tlr client API:
 
 You can create a landing page for quick call links on your server in order to fully customize the user experience to match your brand. You can get started by copying the “calling.html” page from our demo to your server.
 
-### Get quick links using built-in UI
+### Get the list of all quick call links that the user has created using built-in UI
 
 ```javascript
 tlr.quickLinks.open();
 ```
 
-### Get quick links using code only
+### Get quick call links using code only
 ```javascript
 tlr.quickLinks.get().then(data => {
   // example of the data object
