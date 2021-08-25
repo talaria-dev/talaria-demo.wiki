@@ -26,7 +26,7 @@ $.get('/api/quick_calling/', {
 });
 ```
 
-Here is an example suing REST API:
+Here is an example using tlr client API:
 
 ```javascript
  tlr.quickLinks.createLink(name).then(function(data){  
