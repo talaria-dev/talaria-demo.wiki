@@ -1,8 +1,8 @@
 Quick call links can be used by your user to get on the call with people outside of their organizations without requiring those people to register the accounts or enter passwords. Once generated, quick call links are valid for 24 hours. After 24 hours the link (and associated quick call token) expires and cannot be used.
 
-To generate a quick call link, call “quick_calling” on our API and pass client_id, client_token, username,  user_full_name, invited_person_name, and optional avatar and room. username and  user_full_name are of the person that invites- current user.
+To generate a quick call link, you can call use “quick_calling” on our API and pass client_id, client_token, username,  user_full_name, invited_person_name, and optional avatar and room. username and  user_full_name are of the person that invites- current user. 
 
-Here is an example:
+Here is an example suing REST API:
 
 ```javascript
 $.get('/api/quick_calling/', {
@@ -25,6 +25,26 @@ $.get('/api/quick_calling/', {
   }
 });
 ```
+
+Here is an example suing REST API:
+
+```javascript
+ tlr.quickLinks.createLink(name).then(function(data){  
+      var link_url = data.quick_call_link;
+      var link ='<a href="'+link_url+'" target="_blank">Click here to call support agent!</a>'
+      navigator.clipboard.writeText(link).then(function() {
+        tlr.notify({
+          icon: 'refresh',
+          icon_color: 'green',
+          message: 'Quick Call Link Copied to Clipboard!',
+          autohide: true
+        });
+      }, function() {
+        console.log('error copying quick call link!');
+      });
+    
+    }).catch(error => {console.log(error)});
+'''
 
 You can create a landing page for quick call links on your server in order to fully customize the user experience to match your brand. You can get started by copying the “calling.html” page from our demo to your server.
 
