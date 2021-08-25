@@ -1,8 +1,6 @@
 Quick call links can be used by your user to get on the call with people outside of their organizations without requiring those people to register the accounts or enter passwords. Once generated, quick call links are valid for 24 hours. After 24 hours the link (and associated quick call token) expires and cannot be used.
 
-To generate a quick call link, you can call use “quick_calling” on our API and pass client_id, client_token, username,  user_full_name, invited_person_name, and optional avatar and room. username and  user_full_name are of the person that invites- current user. 
-
-Here is an example using REST API:
+To generate a quick call link, you can call use “quick_calling” on our REST API or use the tlr client API.
 
 ```javascript
 $.get('/api/quick_calling/', {
