@@ -60,7 +60,7 @@ tlr.AVMessages.open();
 ### Get the list of all media messages using code only
 
 ```javascript
-tlr.avMessages.get().then(data => {
+tlr.AVMessages.get().then(data => {
   // example of the data object:
   // created_at: "2021-01-26T10:24:14.000Z"
   // expiration_time: "2021-02-25T10:24:14.000Z"
