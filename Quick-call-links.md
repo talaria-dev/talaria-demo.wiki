@@ -2,7 +2,7 @@ Quick call links can be used by your user to get on the call with people outside
 
 To generate a quick call link, you can call use “quick_calling” on our API and pass client_id, client_token, username,  user_full_name, invited_person_name, and optional avatar and room. username and  user_full_name are of the person that invites- current user. 
 
-Here is an example suing REST API:
+Here is an example using REST API:
 
 ```javascript
 $.get('/api/quick_calling/', {
