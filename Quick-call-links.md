@@ -32,8 +32,7 @@ Here is an example using tlr client API:
  tlr.quickLinks.createLink(name).then(function(data){  
       var link_url = data.quick_call_link;
       
-    
-    }).catch(error => {console.log(error)});
+ }).catch(error => {console.log(error)});
 ```
 
 You can create a landing page for quick call links on your server in order to fully customize the user experience to match your brand. You can get started by copying the “calling.html” page from our demo to your server.
