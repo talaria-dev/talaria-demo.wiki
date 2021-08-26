@@ -1,4 +1,6 @@
-You can create a conference room and get an access link that you can share with others. There are two options.
+Talaria conference rooms support up to 50 persons in the conference call. While these are theoretical limitations, it is important to understand that practical limitations, in most cases, are nearer to 30 people, because of bandwidth and hardware limitations of involved participants.
+
+You can create a conference room and get an access link that you can share with others. Access is secured by URL with token and a password is not required to join. 
 
 ### Create conference room using UI
 Please note that you need to be connected to the server or to perform configure before you start to create conference room. 
@@ -15,7 +17,7 @@ tlr.configure({
 });
 ```
 
-And then to open UI dialog
+And then to open UI dialogue
 
 ```javascript
 tlr.confRoom.open();
