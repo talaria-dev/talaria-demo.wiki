@@ -111,6 +111,6 @@ $.get('https://rtc.talaria.solutions/api/quick_calling/', {
   }
 });
 ```
-See more about quick call links here: Quick call links
+See more about quick call links [here](https://github.com/talaria-dev/talaria-demo/wiki/Quick-call-links). 
 
 
