@@ -145,7 +145,7 @@ single_incoming_call - target user is in single incoming call mode (see single_i
 call_full - target user is already in the conference call with 4 participants and no further callers can be added
 
 #### message
-message event is fired when new peer (other online user in the same room) message is received.
+message event is fired when new P2P (other online user in the same room) message is received.
 
 ```javascript
 tlr.on('message', (message) => {
