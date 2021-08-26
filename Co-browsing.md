@@ -16,22 +16,22 @@ To start the co-browsing session, call the ```requestConnection``` method and pa
 tlr.cobrowsing.requestConnection('123-John Doe');
 ```
 
-### Cobrowsing continuity
+### Co-browsing continuity
 
-Cobrowser continuity is the process of auto-reconnecting two sides after page refresh, network loss, or similar events. When enabled, the session will be automatically re-connected without any user action.
+Co-browsing continuity is the process of auto-reconnecting two sides after page refresh, network loss, or similar events. When enabled, the session will be automatically re-connected without any user action.
 
-Cobrowser continuity is enabled by default, and if you want to disable it, set ```enable_cobrowsing_continuity``` to true. Please note that this parameter needs to be set on both sides (agent and client) in order to take effect.
+Co-browsing continuity is enabled by default, and if you want to disable it, set ```enable_cobrowsing_continuity``` to true. Please note that this parameter needs to be set on both sides (agent and client) in order to take effect.
 
-### Cobrowsing continuity timeout
+### Co-browsing continuity timeout
 
-```cobrowsing_continuity_timeout``` parameter determines how long (in seconds) the continuity process should wait before canceling auto-reconnect. The default value is 15 and this means that the agent side will try to auto-reconnect the client side for 15 seconds. After that, reconnection will be canceled and an agent will have to send a new request for cobrowsing to the client.
+```cobrowsing_continuity_timeout``` parameter determines how long (in seconds) the continuity process should wait before cancelling auto-reconnect. The default value is 15 and this means that the agent side will try to auto-reconnect the client-side for 15 seconds. After that, reconnection will be cancelled and an agent will have to send a new request for cobrowsing to the client.
 
 ### Hiding elements
 The client can select certain elements from being broadcasted to the agent. This can be achieved in two ways.
 
-1. By setting ```enable_cobrowsing_continuity``` to ```false``` (on both sides) prompt dialog will be shown to the client asking if he wants to hide some elements on the screen. If the client chooses to accept, UI will be presented to the client enabling him to point on elements that need to be hidden.
+1. By setting ```enable_cobrowsing_continuity``` to ```false``` (on both sides) prompt dialogue will be shown to the client asking if he wants to hide some elements on the screen. If the client chooses to accept, UI will be presented to the client enabling him to point on elements that need to be hidden.
 
-2. If ```enable_cobrowsing_continuity``` is set to ```true``` (default), the user will not have any UI to interact with and this functionality needs to be implemented manually. Implement this by adding the ```.rr-block``` class on an element in the DOM that needs to be hidden from the other side and that's it. Make sure to do this before cobrowsing session is started.
+2. If ```enable_cobrowsing_continuity``` is set to ```true``` (default), the user will not have any UI to interact with and this functionality needs to be implemented manually. Implement this by adding the ```.rr-block``` class on an element in the DOM that needs to be hidden from the other side and that's it. Make sure to do this before the co-browsing session is started.
 
 ### Known issues
 
