@@ -1,4 +1,6 @@
-The online presence of the person (user) can be checked using the “isUserOnline” method, which returns true if the given username is online, or false if not online at the moment.
+The online presence of the person (user) can be checked using the `tlr.getUserPresence(username)` method, which returns the presence object if the given username is online, or `null` if not online at the moment.
+
+You can check your presence from `tlr.selfInfo.presence`. Note that `tlr.selfInfo` can be null if you are not connected to the rtc server.
 
 ```javascript
 tlr.isUserOnline('qc-7dd94a7-jo');
