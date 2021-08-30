@@ -183,7 +183,7 @@ tlr.configure({
   },
   //...
   ]
-})
+});
 ```
 
 #### popup
@@ -192,7 +192,7 @@ You can pass popup: true to the configuration object to specify that page from w
 ```javascript
 tlr.configure({
   popup: true
-})
+});
 ```
 
 #### call_continuity_timeout
@@ -201,7 +201,7 @@ You can specify how long, in seconds, should we try to re-connect the call in th
 ```javascript
 tlr.configure({
   call_continuity_timeout: 25
-})
+});
 ```
 
 #### enable_cobrowsing_continuity
@@ -211,7 +211,7 @@ Whether to enable automatic re-connection of co-browsing session in the case of 
 ```javascript
 tlr.configure({
   enable_cobrowsing_continuity: false
-})
+});
 ```
 
 #### cobrowsing_continuity_timeout
@@ -221,8 +221,25 @@ You can specify how long, in seconds, should we try to re-connect the co-browsin
 ```javascript
 tlr.configure({
   cobrowsing_continuity_timeout: 25
-})
+});
 ```
+
+#### presence_colors
+
+You can specify custom presence colors for presence states
+
+```javascript
+tlr.configure({
+  presence_colors: {
+    dnd: '#FB6C6C',
+    away: '#ffaa00',
+    chat: '#40ca71',
+    xa: '#ddd'
+  }
+});
+```
+
+
 
 
 
