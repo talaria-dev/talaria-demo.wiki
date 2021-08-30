@@ -3,7 +3,11 @@ The online presence of the person (user) can be checked using the `tlr.getUserPr
 You can check your presence from `tlr.selfInfo.presence`. Note that `tlr.selfInfo` can be null if you are not connected to the rtc server.
 
 ```javascript
-tlr.isUserOnline('qc-7dd94a7-jo');
+presenceObjectExample: {
+  code: 'dnd',
+  state: 'Do not disturb',
+  status: 'On meeting...'
+};
 ```
 
 Also, by listening to the “[onlinepresencechanged](https://github.com/talaria-dev/talaria-demo/wiki/Events#onlinepresencechanged)” event, that is triggered whenever a user enters (online) or leaves the room (offline), the user’s online status can be determined.
