@@ -10,6 +10,8 @@ Also, by listening to the “[onlinepresencechanged](https://github.com/talaria-
 
 You can change your presence info by calling the `tlr.updatePresence(code, status)` method and passing two parameters. `code` is a string that represents the state and can be one of `chat`, `away`, `dnd`, `xa`. `status` is a string which can be anything.
 
+You can use `tlr.updatePresenceUi()` if you want to show a dialog with a form for changing the presence options.
+
 You can change default state names by overriding `i18n` values when configuring the client.
 
 ```javascript
