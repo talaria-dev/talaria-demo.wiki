@@ -10,13 +10,13 @@ presenceObjectExample: {
 };
 ```
 
-Also, by listening to the “[onlinepresencechanged](https://github.com/talaria-dev/talaria-demo/wiki/Events#onlinepresencechanged)” event, that is triggered whenever a user enters (online) or leaves the room (offline), the user’s online status can be determined.
+Also, by listening to the “[onlinepresencechanged](https://github.com/talaria-dev/talaria-demo/wiki/Events#onlinepresencechanged)” event, that is triggered whenever a user enters (online) or leaves the room (offline), or when the user changes his presence status, the user’s online status can be determined.
 
 ### Updating presence
 
 You can change your presence info by calling the `tlr.updatePresence(code, status)` method and passing two parameters. `code` is a string that represents the state and can be one of `chat`, `away`, `dnd`, `xa`. `status` is a string which can be anything.
 
-You can use `tlr.updatePresenceUi()` if you want to show a dialog with a form for changing the presence options.
+You can use `tlr.updatePresenceUi()` if you want to show a dialogue with a form for changing the presence options.
 
 You can change default state names by overriding `i18n` values when configuring the client.
 
@@ -33,7 +33,7 @@ tlr.configure({
 });
 ```
 
-You can specify custom presence colors for presence states
+You can specify custom presence colours for presence states
 
 ```javascript
 tlr.configure({
@@ -45,3 +45,7 @@ tlr.configure({
   }
 });
 ```
+
+### xa/Invisible presence state
+
+When a user sets his presence to 'xa'/Invisible he will still be connected to Talaria and see the online status of other users and will be able to call them, but he will appear offline to everybody else, and nobody will be able to call or message him.
