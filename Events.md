@@ -8,16 +8,22 @@ onlinepresencechanged event is triggered whenever some user enters (come online)
 ```
 
 ```javascript
-tlr.on('onlinepresencechanged', (onlineUsers) => {
-  /*
+tlr.on('onlinepresencechanged', (onlineUsers) => {  
   // onlineUsers is an array of users that are currently online, e.g.
   [{
-    username: 'rs-1234-John Doe', 
-    id: '1234',
-    full_name: 'John Doe',
-    avatar: '/_UserUploads/ProfileImg/1234'
-  }]
-  */
+    avatar: '',
+    full_name: "John Doe",
+    id: "1234",
+    presence: {
+      code: "dnd",
+      color: "#FB6C6C",
+      state: "Do not disturb",
+      status: "On meeting...",
+    },
+    room_join_time: 1630315369485,
+    rtcid: "D3pwiRQ50VRSV7gG",
+    username: "-1234-John Doe"
+  }]  
 
   $('.contact').each(function(i, contact){
     const online = $.grep(onlineUsers, function(user){
