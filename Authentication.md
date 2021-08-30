@@ -101,7 +101,7 @@ $.get('https://rtc.talaria.solutions/api/quick_calling/', {
   user_full_name: user_full_name, 
   avatar: avatar, 
   invited_person_name: invited_person_name, 
-  room: room
+  room_name: room_name
 }, (data, status, xhr) => {        
   if (data.error) {
     console.log('error: '+ data.error);
