@@ -6,7 +6,7 @@ tlr.isUserOnline('qc-7dd94a7-jo');
 
 Also, by listening to the “[onlinepresencechanged](https://github.com/talaria-dev/talaria-demo/wiki/Events#onlinepresencechanged)” event, that is triggered whenever a user enters (online) or leaves the room (offline), the user’s online status can be determined.
 
-### updatePresence
+### Updating presence
 
 You can change your presence info by calling the `tlr.updatePresence(code, status)` method and passing two parameters. `code` is a string that represents the state and can be one of `chat`, `away`, `dnd`, `xa`. `status` is a string which can be anything.
 
@@ -21,6 +21,19 @@ tlr.configure({
       chat: 'Available',
       xa: 'Invisible'
     }
+  }
+});
+```
+
+You can specify custom presence colors for presence states
+
+```javascript
+tlr.configure({
+  presence_colors: {
+    dnd: '#FB6C6C',
+    away: '#ffaa00',
+    chat: '#40ca71',
+    xa: '#ddd'
   }
 });
 ```
