@@ -1,5 +1,7 @@
 The online presence of the person (user) can be checked using the `tlr.getUserPresence(username)` method, which returns the presence object if the given username is online, or `null` if not online at the moment.
 
+Using, or setting presence is optional, and if not specifically set, the user will be available/online when connected to the Talaria server and offline when disconnected.
+
 You can check your presence from `tlr.selfInfo.presence`. Note that `tlr.selfInfo` can be null if you are not connected to the rtc server.
 
 ```javascript
