@@ -17,7 +17,7 @@ tlr.createMediaMessage({
   recipient_name: 'John Doe', // recipient name, optional
   info_title: 'Create media message', // UI dialogue title, optional
   info_message: 'Message under the info_title', //I dialogue explanation message, optional
-  send_message_text: 'Upload Message', // this is text for the UI button label
-  success_message: 'You have successfully created media message' // Success message after upload
+  send_message_text: 'Upload Screencast', // this is text for the UI button label
+  success_message: 'You have successfully created screencast' // Success message after upload
 }, function(data){console.log(data)});
 ```
