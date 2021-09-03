@@ -76,7 +76,7 @@ tlr.AVMessages.get().then(data => {
 ```javascript
 tlr.createMediaMessage({
   screencast: false, // if you want to record screencast,
-  title: 'My message to you' // message title, optional
+  title: 'My message to you', // message title, optional
   recipient_name: 'John Doe', // recipient name, optional
   info_title: 'Create media message', // UI dialogue title, optional
   info_message: 'Message under the info_title', //I dialogue explanation message, optional
