@@ -71,6 +71,17 @@ tlr.AVMessages.get().then(data => {
 }).catch(error => console.log(error));
 ```
 
+### Create new custom media message using UI dialog
+
+```javascript tlr.createMediaMessage({
+  screencast: true, // if you want to record screencast,
+  full_name: 'John Doe', // required
+  info_title: 'Create media message', // optional
+  info_message 'Message under the info_title', // optional
+  send_message_text: 'Upload Message', // this is text for button label
+  success_message: 'You successfully created media message' // Success message after upload
+});
+
 
 
 
