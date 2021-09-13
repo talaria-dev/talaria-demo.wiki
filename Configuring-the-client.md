@@ -42,9 +42,27 @@ tlr.configure({enable_file_transfer: false});
 ```
 
 #### avatar_path
-Sets the path to the user avatar. Must be an absolute path.
+Sets the path to the user avatar. The default value is ```null```.
+
+String example
+ 
 ```javascript
-tlr.configure({avatar_path:'https://talaria.solutions/images/jondoe.jpg'});
+tlr.configure({
+  avatar_path: 'https://yourdomain.com/avatars/{id}.jpg'
+});
+```
+
+Function example
+```javascript
+tlr.configure({
+  avatar_path: function(user){
+   // user = {
+   //   id: '1234',
+   //   full_name: 'John Doe',
+   //   username_prefix: 'abc'
+   // }
+   return 'https://yourdomain.com/avatars/'+ user.id +'.jpg';
+});
 ```
 
 #### room_name
