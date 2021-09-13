@@ -62,13 +62,10 @@ tlr.configure({
    //   username_prefix: 'abc'
    // }
    return 'https://yourdomain.com/avatars/'+ user.id +'.jpg';
+   // or return default image if user doesn't have avatar.
+   return 'https://yourdomain.com/default_avatar_image.jpg';
 });
 ```
-##### Fix broken avatar image
-```html
-<img src="tlr.config.user.avatar" onerror="tlr.fixImage(this, 'person')" />
-```
-
 
 #### room_name
 Set the name of the room to join. By default, if room_name is not specified, all the users connecting with some client_id, e.g. “acme” are placed into the room “acme”. If you specify room_name “myroom”, and use the aforementioned client_id, your user will join the room “acme-myroom”. See “Rooms and how to use them” below for more info.
