@@ -2,13 +2,11 @@ You can open Talaria in a new window and separate it from the main website or an
 
 Once you are connected to the Talaria server in the popup page, you get disconnected from the main page and then connected again with a special ID. The reason for this is to be able to accept co-browsing requests on the main page while all calling and chat communication stays in the popup.
 
-**NOTE: Due to the browser limitations, this functionality is not working in the Safari browser.**
+#### Open popup window
 
-### Button example
+#### Close popup window
 
-```html
-<a href="../popup.html" target="popup" onclick="window.open('../popup.html','popup','width=600,height=500')">Open popup window</a>
-```
+#### Listen popup events
 
 ### Popup HTML example
 
