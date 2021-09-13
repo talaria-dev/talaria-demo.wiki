@@ -42,9 +42,11 @@ tlr.configure({enable_file_transfer: false});
 ```
 
 #### avatar_path
-Sets the path to the user avatar. The default value is ```null```.
+Sets the path to the user avatar. You can pass the string value or function. The default value is ```null```.
 
 ##### String example
+
+You can set the absolute or relative path to the avatars on your system using any of the user object params, e.g. id.
  
 ```javascript
 tlr.configure({
@@ -53,6 +55,7 @@ tlr.configure({
 ```
 
 ##### Function example
+
 ```javascript
 tlr.configure({
   avatar_path: function(user){
