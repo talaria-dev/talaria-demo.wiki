@@ -7,7 +7,7 @@ Once you are connected to the Talaria server in the popup page, you get disconne
 tlr.popup.open({
   width: 400, // default 500
   height: 500, // default 600
-  url: 'http://example.com/popup.php' // default rtc.talaria.solutions/popup
+  url: 'http://example.com/popup.php' // default rtc.talaria.solutions/popup.html
 });
 ```
 The configuration object that you can pass is optional.
