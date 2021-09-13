@@ -1,4 +1,4 @@
-You can open Talaria in a new window and separate it from the main website or an application. To do that you'll need to add a button on your main website or app and create an HTML page for the new popup window.
+You can open Talaria in a new window and separate it from the main website or an application. To do that you'll call the method ``` tlr.popup.open({ url: 'path_to_popup_page'})```.
 
 Once you are connected to the Talaria server in the popup page, you get disconnected from the main page and then connected again with a special ID. The reason for this is to be able to accept co-browsing requests on the main page while all calling and chat communication stays in the popup.
 
