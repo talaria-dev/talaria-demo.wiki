@@ -42,7 +42,8 @@ tlr.configure({enable_file_transfer: false});
 ```
 
 #### avatar_path
-Sets the path to the user avatar. You can pass the string value or function. The default value is ```null```.
+
+This is used to specify to tlr client how to map users to their avatars. You can pass the string value or function. The default value is ```null```, and in that case out fallback "user silhouette" image will be shown instead of the user's avatar.
 
 ##### String example
 
