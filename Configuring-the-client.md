@@ -44,7 +44,7 @@ tlr.configure({enable_file_transfer: false});
 #### avatar_path
 Sets the path to the user avatar. The default value is ```null```.
 
-String example
+##### String example
  
 ```javascript
 tlr.configure({
@@ -52,7 +52,7 @@ tlr.configure({
 });
 ```
 
-Function example
+##### Function example
 ```javascript
 tlr.configure({
   avatar_path: function(user){
@@ -64,6 +64,9 @@ tlr.configure({
    return 'https://yourdomain.com/avatars/'+ user.id +'.jpg';
 });
 ```
+##### Fix broken avatar image
+```html
+<img src="tlr.config.user.avatar" onerror="tlr.fixImage(this, 'person')" />
 
 #### room_name
 Set the name of the room to join. By default, if room_name is not specified, all the users connecting with some client_id, e.g. “acme” are placed into the room “acme”. If you specify room_name “myroom”, and use the aforementioned client_id, your user will join the room “acme-myroom”. See “Rooms and how to use them” below for more info.
