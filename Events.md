@@ -193,7 +193,7 @@ tlr.on('chatmessage', (message) => {
 
 #### popupopened
 
-The event is fired every time Talaria is connected in a new popup window. See [here](https://github.com/talaria-dev/talaria-demo/wiki/Popup-window) about popup windows.
+The event is fired every time Talaria is connected in a new popup window. See [here](https://github.com/talaria-dev/talaria-demo/wiki/Popup-window) about the popup windows.
 
 ```javascript
 tlr.on('popupopened', () => {
@@ -205,7 +205,7 @@ tlr.on('popupopened', () => {
 
 #### popupclosed
 
-The event is fired every time Talaria connected popup window is closed. See [here](https://github.com/talaria-dev/talaria-demo/wiki/Popup-window) about popup windows.
+The event is fired every time Talaria connected popup window is closed. See [here](https://github.com/talaria-dev/talaria-demo/wiki/Popup-window) about the popup windows.
 
 ```javascript
 tlr.on('popupclosed', () => {
