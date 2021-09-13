@@ -19,7 +19,7 @@ tlr.popup.close();
 
 #### Listen popup events
 ```javascript
-tlr.on('popupopen', () => {});
+tlr.on('popupopened', () => {});
 tlr.on('popupclosed', () => {});
 ```
 
