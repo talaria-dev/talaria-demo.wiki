@@ -18,6 +18,11 @@ tlr.popup.close();
 ```
 
 #### Listen popup events
+```javascript
+tlr.on('popupopen', () => {});
+tlr.on('popupclosed', () => {});
+```
+
 
 #### Popup HTML example
 
