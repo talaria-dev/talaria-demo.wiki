@@ -217,7 +217,7 @@ tlr.on('popupclosed', () => {
 
 #### contactadded
 
-This event is fired when contact is added externally. If you add contacts in your main window this will be fired in the popup window if is open and vice versa.
+This event is fired when contact is added externally. If you add contact in your main window this will be fired in the popup window if is open and vice versa.
 
 ```javascript
 tlr.on('contactadded', () => {
@@ -229,7 +229,7 @@ tlr.on('contactadded', () => {
 
 #### contactremoved
 
-This event is fired when contact is removed externally. If you add contacts in your main window this will be fired in the popup window if is open and vice versa.
+This event is fired when contact is removed externally. If you remove contact in your main window this will be fired in the popup window if is open and vice versa.
 
 ```javascript
 tlr.on('contactremoved', () => {
