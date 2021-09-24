@@ -210,15 +210,6 @@ tlr.configure({
 });
 ```
 
-#### popup
-You can pass popup: true to the configuration object to specify that page from which you are connecting is popup calling page. Read more [here](https://github.com/talaria-dev/talaria-demo/wiki/Popup-window).
-
-```javascript
-tlr.configure({
-  popup: true
-});
-```
-
 #### call_continuity_timeout
 You can specify how long, in seconds, should we try to re-connect the call in the case of interruption before giving up (hanging up). Default is 15 seconds.
 
