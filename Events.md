@@ -214,3 +214,27 @@ tlr.on('popupclosed', () => {
   */
 });
 ```
+
+#### contactadded
+
+This event is fired when contact is added externally. If you add contacts in your main window this will be fired in the popup window if is open and vice versa.
+
+```javascript
+tlr.on('contactadded', () => {
+  /*
+  do something here
+  */
+});
+```
+
+#### contactremoved
+
+This event is fired when contact is removed externally. If you add contacts in your main window this will be fired in the popup window if is open and vice versa.
+
+```javascript
+tlr.on('contactremoved', () => {
+  /*
+  do something here
+  */
+});
+```
