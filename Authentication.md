@@ -4,7 +4,7 @@ Although you can use client_token directly in your web page to authenticate, it 
 
 Quick call tokens (quick_call_token) are used to authenticate people invited to call by your user. Once generated they last for 24 hours and provide your users with the ability to get on the call with somebody outside of your organization very simply, without the need for account creation or password entering by the invited party.
 
-### Authentication using client token
+## Authentication using client token
 
 ```javascript
 tlr.init({  
@@ -26,7 +26,7 @@ tlr.configure({
 });
 ```
 
-### Authentication using auth token
+## Authentication using auth token
 
 You'll need to pass ```auth_token``` as a credential parameter. It can be the actual token that you already have, or ```null```. If it's ```null```, then the API will use ```getFreshAuthToken``` to get the ```auth_token``` when needed. ```getFreshAuthToken``` is a call to your server and must return a ```Promise``` resolved with the ```auth_token```. You can see examples in Ruby and Node.js below.
 It's recommended that you use this authentication method for security reasons.
@@ -80,7 +80,7 @@ tlr.init({
 });
 ```
 
-### Authentication using quick call token
+## Authentication using quick call token
 
 ```javascript
 tlr.init({  
@@ -102,7 +102,7 @@ tlr.configure({
 });
 ```
 
-### Obtaining the auth token
+## Obtaining the auth token
 
 The preferred authentication method is using the auth token that is obtained on your server-side and is passed to the client. That way you are protecting your client_id, and are only exposing temporary auth_token in client-side code. Auth token is valid for 8 hours, and you can obtain it by doing a POST request on our API’s “auth” end-point. Here is JavaScript sample code:
 
@@ -121,7 +121,7 @@ $.post('https://rtc.talaria.solutions/api/auth/', {
 
 Refreshing of the token happens automatically- when the old one expires, our server will return the refreshed one.
 
-### Obtaining the quick call token
+## Obtaining the quick call token
 
 You can obtain it by doing the GET request on our API’s “quick_calling” end-point. Here is JavaScript sample code:
 
