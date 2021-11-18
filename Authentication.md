@@ -53,7 +53,19 @@ end
 #### Node.js example
 
 ```javascript
-  // comment
+const axios = require('axios')
+
+axios
+  .post('https://rtc.talaria.solutions/api/auth', {
+    client_id: 'acme',
+    client_token: '1234567890'
+  })
+  .then(res => {
+    console.log(`auth_token: ${res.data.auth_token}`)
+  })
+  .catch(error => {
+    console.error(error)
+  })
 ```
 
 #### Client implementation 
