@@ -29,6 +29,7 @@ tlr.configure({
 ### Authentication using auth token
 
 You'll need to pass ```auth_token``` as a credential parameter. It can be the actual token that you already have, or ```null```. If it's ```null```, then the API will use ```getFreshAuthToken``` to get the ```auth_token``` when needed. ```getFreshAuthToken``` is a call to your server and must return a ```Promise``` resolved with the ```auth_token```. You can see examples in Ruby and Node.js below.
+It's recommended that you use this authentication method for security reasons.
 
 #### Ruby on Rails example
 
@@ -43,8 +44,14 @@ def get_talaria_token
         
   render :json => res.body.to_json
 end
+```
+#### Node.js example
 
-It's recommended that you use this authentication method for security reasons.  
+```javascript
+  // comment
+```
+
+#### Client implementation 
 
 ```javascript
 tlr.init({  
