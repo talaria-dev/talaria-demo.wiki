@@ -43,7 +43,7 @@ class AuthController
     res = Net::HTTP.post_form(
       url,
       'client_id' => 'acme',
-      'client_token' => '848711221258327603164791847866703138548390957'
+      'client_token' => '1234567890'
     )
         
     render :json => res.body.to_json
