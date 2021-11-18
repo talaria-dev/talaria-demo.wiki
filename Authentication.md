@@ -34,15 +34,20 @@ It's recommended that you use this authentication method for security reasons.
 #### Ruby on Rails example
 
 ```ruby
-def get_talaria_token
-  url = URI('https://rtc.talaria.solutions/api/auth/')    
-  res = Net::HTTP.post_form(
-    url,
-    'client_id' => 'acme',
-    'client_token' => '848711221258327603164791847866703138548390957'
-  )
+require 'uri'
+require 'net/http'
+
+class AuthController
+  def get_talaria_token
+    url = URI('https://rtc.talaria.solutions/api/auth/')    
+    res = Net::HTTP.post_form(
+      url,
+      'client_id' => 'acme',
+      'client_token' => '848711221258327603164791847866703138548390957'
+    )
         
-  render :json => res.body.to_json
+    render :json => res.body.to_json
+  end
 end
 ```
 #### Node.js example
