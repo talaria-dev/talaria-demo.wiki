@@ -28,23 +28,17 @@ tlr.configure({
 
 ### Authentication using auth token
 
+You'll need to pass ```auth_token``` as a credential parameter. It can be the actual token that you already have, or ```null```. If it's ```null```, then the API will use ```getFreshAuthToken``` to get the ```auth_token``` when needed. ```getFreshAuthToken``` must return a ```Promise``` resolved with the ```auth_token```.
+
+It's recommended that you use this authentication method for security reasons.  
+
 ```javascript
 tlr.init({  
- credentials: {
+  credentials: {
     client_id: 'acme',
-    auth_token: '01234567890'
-  }
-});
-```
-
-Or, you can use the configure method:
-
-```javascript
-tlr.configure({  
- credentials: {
-    client_id: 'acme',
-    auth_token: '01234567890'
-  }
+    auth_token: token<string> || null
+  },
+  getFreshAuthToken: yourServerCall<Promise>
 });
 ```
 
