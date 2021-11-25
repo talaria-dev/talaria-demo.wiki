@@ -254,6 +254,10 @@ tlr.configure({
 });
 ```
 
+#### call_ring_timeout
+
+It's the interval in seconds before the outgoing call is droped. Default value is 60 seconds.
+
 
 
 
