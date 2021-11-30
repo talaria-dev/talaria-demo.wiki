@@ -26,7 +26,7 @@ tlr.configure({language:'sr_Latn'});
 ```
 
 #### i18n
-Sets the copy for the user interface. It can be used to override specific default strings, or even to add complete translation of UI in a new language.
+Sets the copy for the user interface. It can be used to override specific default strings, or even to add complete translation of UI in a new language. A list of all strings can be seen here: [https://github.com/talaria-dev/talaria-demo/blob/master/demo/en.js](https://github.com/talaria-dev/talaria-demo/blob/master/demo/en.js)
 
 ```javascript
 tlr.configure({i18n:
