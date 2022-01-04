@@ -264,5 +264,15 @@ tlr.configure({
 });
 ```
 
+#### call_to_room_transition
+
+Whether to enable or disable seamless transition from P2P call into the conference room when more that 4 persons are in the call. Also, when it's enabled, an additional button is shown in the call toolbar for manual switching to the conference room. This is enabled by default.
+
+```javascript
+tlr.configure({
+  call_to_room_transition: false
+});
+```
+
 
 
