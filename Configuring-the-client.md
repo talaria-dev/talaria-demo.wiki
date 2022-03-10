@@ -120,13 +120,15 @@ tlr.configure({
   user: {
     username_prefix: username_prefix,
     id: user_id,
-    full_name: full_name
+    full_name: full_name,
+    email: email
   }
 });
 ```
 username_prefix is an optional param, and you can use it to separate your users into groups. 
 id (required) should be a unique id on the calling system of the given user. Suggested is to set it to users id on your system.
 full_name (required) is a user's full name (first and last name) and it is used to display incoming caller names without requiring us to maintain a contact list or to do additional requests.
+email is optional, and if provided will be used for notification about conference recordings- notify the user when the recording is available.
 
 #### credentials
 credentials is required param. See more above, under “Authentication”. 
