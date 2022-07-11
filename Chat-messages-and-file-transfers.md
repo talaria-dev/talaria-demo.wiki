@@ -41,7 +41,7 @@ function saveChatMessage(message){
 // tlr.config
 // ...
 {
-chat_message_setter: saveChatMessages
+chat_message_setter: saveChatMessage
 }
 ```
 
