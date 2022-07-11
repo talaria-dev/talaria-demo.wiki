@@ -238,3 +238,25 @@ tlr.on('contactremoved', () => {
   */
 });
 ```
+#### confroomjoined
+
+This event is fired when the user joined the conference room and it will return roomIdToken.
+
+```javascript
+tlr.on('confroomjoined', (roomIdToken) => {
+  /*
+  do something here
+  */
+});
+```
+#### confroomleft
+
+This event is fired when the user leaves the conference room and it will return roomIdToken.
+
+```javascript
+tlr.on('confroomleft', (roomIdToken) => {
+  /*
+  do something here
+  */
+});
+```
