@@ -27,6 +27,7 @@ function getChatMessages(participants){
 chat_message_getter: getChatMessages
 }
 ```
+If you set the second option (```chat_message_getter```), the first one will be ignored.
 
 ```chat_message_setter``` - A promise that will resolve once the message has been saved to the server. Used when storing conversations on the client's server. (default is ```null```)
 
@@ -44,9 +45,6 @@ function saveChatMessage(message){
 chat_message_setter: saveChatMessage
 }
 ```
-
-If you set the second option (```chat_message_getter```), the first one will be ignored.
-
 ### Clear chat conversations in local storage
 That is recommended to be performed when a user is logged off from your application or website.
 
