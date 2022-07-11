@@ -58,3 +58,8 @@ tlr.confRoom.getList().then((data) => {
   // title: "Test conference room"
 }).catch(error => console.log(error));
 ```
+### Join the conference room using code only
+
+```javascript
+tlr.confRoom.join(roomIdToken);
+```
