@@ -40,6 +40,18 @@ tlr.confRoom.create({
 });
 ```
 
+### Understanding conference room modes
+
+The mode parameter controls the behaviour of the algorithm that determines how much bandwidth is allocated to each track (video stream) in the conference.
+
+Grid mode should be used in use-cases where all subscribed video tracks are equally important. When this mode is used, the available bandwidth is split uniformly among all the tracks independently of their priorities. 
+
+Collaboration mode is for applications where some video tracks are more important than others, but we still want to keep the rest of the video tracks visible, for example, in videoconferencing meetings having the typical UI layout where the dominant speaker is rendered in the central area, and the rest of participants are rendered as thumbnails in a bottom row. When a participant is configured to use collaboration mode, the available bandwidth is split in proportion to the render area (i.e. video dimensions) assigned to each track.  That means that the dominant speaker has most of the bandwidth assigned.
+
+Presentation mode is for use-cases where some video tracks are critical for the end-user experience and must be preserved at any cost, for example, in webinars where a speaker shares some kind of presentation to an audience of viewers. In this case, viewers' webcams should rather be switched-off if the webinar screen share quality is at risk.
+When a participant is configured to use presentation mode, higher priority tracks will be assigned all the bandwidth they require so that only when all the tracks of a given priority are at their maximum, the lower priority ones will be allocated.
+
+
 ### Get conference rooms list using built-in UI
 ```javascript
 tlr.confRoom.openList();
