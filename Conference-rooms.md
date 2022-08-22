@@ -33,11 +33,11 @@ tlr.confRoom.create({
     id: '123',
     full_name: 'Jon Doe'
   },
-  room_title: 'Test Room',
+  room_name: 'Test Room',
   mode: 'Collaboration | Presentation | Grid',
   accessible_from: Date Object,
   accessible_to: Date Object
-});
+}).then((data){console.log(data)});
 ```
 
 ### Understanding conference room modes
