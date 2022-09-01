@@ -35,8 +35,9 @@ tlr.confRoom.create({
   },
   room_name: 'Test Room',
   mode: 'Collaboration | Presentation | Grid',
-  accessible_from: Date Object,
-  accessible_to: Date Object
+  availability: 'next_24_hours | next_7_days | unlimited | custom',
+  accessible_from: Date Object, // required only if 'availability' is set to 'custom'
+  accessible_to: Date Object // required only if 'availability' is set to 'custom'
 }).then((data) => {console.log(data)});
 ```
 
