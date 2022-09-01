@@ -2,8 +2,8 @@ Talaria conference rooms support up to 50 persons in the conference call. While 
 
 You can create a conference room and get an access link that you can share with others. Access is secured by URL with token and a password is not required to join. 
 
-### Create conference room using UI
-Please note that you need to be connected to the server or to perform configure before you start to create conference room. 
+### Create a conference room using UI
+Please note that you need to be connected to the server or to perform configuration before you start to create the conference room. 
 ```javascript
 tlr.configure({
   credentials: {
@@ -33,7 +33,7 @@ tlr.confRoom.create({
     id: '123',
     full_name: 'Jon Doe'
   },
-  email: 'example@mail.com',
+  email: 'example@mail.com', // for sending recordings links
   room_name: 'Test Room',
   mode: 'Collaboration | Presentation | Grid',
   availability: 'next_24_hours | next_7_days | unlimited | custom',
@@ -44,9 +44,9 @@ tlr.confRoom.create({
 
 ### Understanding conference room modes
 
-The mode parameter controls the behaviour of the algorithm that determines how much bandwidth is allocated to each track (video stream) in the conference.
+The mode parameter controls the behavior of the algorithm that determines how much bandwidth is allocated to each track (video stream) in the conference.
 
-Grid mode should be used in use-cases where all subscribed video tracks are equally important. When this mode is used, the available bandwidth is split uniformly among all the tracks independently of their priorities. 
+Grid mode should be used in use cases where all subscribed video tracks are equally important. When this mode is used, the available bandwidth is split uniformly among all the tracks independently of their priorities. 
 
 Collaboration mode is for applications where some video tracks are more important than others, but we still want to keep the rest of the video tracks visible, for example, in videoconferencing meetings having the typical UI layout where the dominant speaker is rendered in the central area, and the rest of participants are rendered as thumbnails in a bottom row. When a participant is configured to use collaboration mode, the available bandwidth is split in proportion to the render area (i.e. video dimensions) assigned to each track.  That means that the dominant speaker has most of the bandwidth assigned.
 
