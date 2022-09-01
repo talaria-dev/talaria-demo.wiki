@@ -33,6 +33,7 @@ tlr.confRoom.create({
     id: '123',
     full_name: 'Jon Doe'
   },
+  email: 'example@mail.com',
   room_name: 'Test Room',
   mode: 'Collaboration | Presentation | Grid',
   availability: 'next_24_hours | next_7_days | unlimited | custom',
