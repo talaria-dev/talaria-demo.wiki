@@ -37,7 +37,7 @@ tlr.confRoom.create({
   mode: 'Collaboration | Presentation | Grid',
   accessible_from: Date Object,
   accessible_to: Date Object
-}).then((data){console.log(data)});
+}).then((data) => {console.log(data)});
 ```
 
 ### Understanding conference room modes
