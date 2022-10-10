@@ -53,7 +53,6 @@ Collaboration mode is for applications where some video tracks are more importan
 Presentation mode is for use-cases where some video tracks are critical for the end-user experience and must be preserved at any cost, for example, in webinars where a speaker shares some kind of presentation to an audience of viewers. In this case, viewers' webcams should rather be switched-off if the webinar screen share quality is at risk.
 When a participant is configured to use presentation mode, higher priority tracks will be assigned all the bandwidth they require so that only when all the tracks of a given priority are at their maximum, the lower priority ones will be allocated.
 
-
 ### Get conference rooms list using built-in UI
 ```javascript
 tlr.confRoom.openList();
@@ -72,6 +71,19 @@ tlr.confRoom.getList().then((data) => {
   // title: "Test conference room"
 }).catch(error => console.log(error));
 ```
+
+### Delete conference room using built-in UI
+```javascript
+tlr.confRoom.openList();
+```
+When the dialogue opens, click on the red trash can icon next to the room name.
+
+### Delete conference room using code only
+
+```javascript
+tlr.confRoom.remove('room_id_token').then().catch(error => console.log(error));
+```
+
 ### Join the conference room using code only
 
 ```javascript
