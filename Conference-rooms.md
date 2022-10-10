@@ -81,7 +81,7 @@ When the dialogue opens, click on the red trash can icon next to the room name.
 ### Delete conference room using code only
 
 ```javascript
-tlr.confRoom.remove('room_id_token').then().catch(error => console.log(error));
+tlr.confRoom.remove(roomIdToken).then().catch(error => console.log(error));
 ```
 
 ### Join the conference room using code only
