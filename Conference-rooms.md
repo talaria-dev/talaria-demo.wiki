@@ -73,6 +73,7 @@ tlr.confRoom.getList().then((data) => {
 ```
 
 ### Delete conference room using built-in UI
+
 ```javascript
 tlr.confRoom.openList();
 ```
@@ -89,3 +90,36 @@ tlr.confRoom.remove(roomIdToken).then().catch(error => console.log(error));
 ```javascript
 tlr.confRoom.join(roomIdToken);
 ```
+
+### Recording conferences
+
+Any conference participant can initiate conference recording. To start recording, open the menu at the bottom of the screen by clicking on "More" and then "Start Recording". The message "Recording has started" will appear in the top right corner of the screen. To stop the recording, open the "More" menu and click "Stop Recording". Upon stopping the recording, a message will appear explaining that the recording will be processed once all participants leave the room. It will also inform who will receive the recording link via notification or email. Please understand:
+
+1. If all participants leave the room with the recording started but nobody has stopped recording, the recording will be lost.
+2. If the user who created the room has an email parameter provided with the user object, the recording link will be sent to that email address.
+3. If the user who created the room doesn't have an email parameter provided with the user object, the recording link will be sent as a talaria notification to that user IF USER HAPPENS TO BE ONLINE AT THE MOMENT WHEN RECORDING IS FINISHED PROCESSING AND IS AVAILABLE.
+
+### Seeing a list of recordings using built-in UI
+
+```javascript
+tlr.confRoom.openRecordings();
+```
+
+### Seeing a list of recordings using code only
+
+```javascript
+tlr.confRoom.getRecordings().then((data) => {
+  console.log(data)
+}).catch(error => console.log(error));
+```
+
+### Delete conference room recordings using built-in UI
+
+```javascript
+tlr.confRoom.openRecordings();
+```
+When the dialogue opens, click on the red trash can icon next to the recording.
+
+
+
+
