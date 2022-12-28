@@ -17,7 +17,7 @@ $.get('/api/quick_calling/', {
     console.log('Error: ' + data.error);
   } else {
     const localtime = new Date(data.data.expiration_time).toString().split(' GMT')[0];
-    console.log('Here is quick call link on SeeYouLink rtc3 server: ' + data.data.quick_call_link);
+    console.log('Here is quick call link: ' + data.data.quick_call_link);
     console.log('Here is quick call token that you can use to create quick call link pointing to the page on your server: ' + data.data.quick_call_token);
     console.log('It will expire at ' + localtime + '.');
   }
