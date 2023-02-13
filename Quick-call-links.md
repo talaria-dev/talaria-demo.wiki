@@ -37,7 +37,9 @@ You can create a landing page for quick call links on your server in order to fu
 
 ### Generating 12-digit codes as quick call tokens
 
-You can pass the "twelve_digit_code" param with the value "true" to generate a simple token that consists of 12 digits instead of a 32-bit complex token. Twelve digits tokens are limited to 1 hour validity period and are meant for convenience when code needs to be given, e.g. via a phone call. This option is currently available only in our REST API.
+[To see more about 12-digit support codes, click here](https://github.com/talaria-dev/talaria-demo/wiki/Support-code-and-widget)
+
+You can pass the "twelve_digit_code" param with the value "true" to generate a simple token that consists of 12 digits instead of a 32-bit complex token. Twelve digits tokens are limited to 1 hour validity period and are meant for convenience when code needs to be given, e.g. via a phone call.
 
 ```javascript
 $.get('/api/quick_calling/', {
