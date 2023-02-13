@@ -69,3 +69,32 @@ You can provide your own support widget icon and style by using data-widget_img 
 <script src="https://cdn.talaria.solutions/client/v1/tlr-scm.min.js" data-show_widget=true data-widget_img="https://mydomain.com/myimage.png"  data-widget_style="width:100px"></script>
 ``` 
 
+#### Enabling support without the visible widget, using JS API
+
+You can load the widget code without showing the widget itself and then use our JS API. First, load the code on each page with data-show_widget=false option:
+
+```html
+<script src="https://cdn.talaria.solutions/client/v1/tlr-scm.min.js" data-show_widget=false></script>
+```  
+
+#### Opening the support code dialogue
+
+```javascript
+ tlr.supportCode.open();
+```
+If there is the code is not yet applied, or if it is expired, when you open it, the apply code screen will be shown. If the valid code is applied, it will show info about the code and the option to remove the code and disconnect.
+
+#### Applying the code without showing the default dialogue
+
+```javascript
+ tlr.supportCode.applySupportCode('516825709161');
+```
+
+#### Removing the code and disconnecting without showing the default dialogue
+
+```javascript
+ tlr.supportCode.removeSupportCode();
+```
+
+
+
