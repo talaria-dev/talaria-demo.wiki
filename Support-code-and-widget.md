@@ -25,7 +25,7 @@ $.get('/api/quick_calling/', {
 Here is an example using the tlr client API:
 
 ```javascript
- tlr.support_code.createSupportCode(optional_person_name).then(function(data){  
+ tlr.supportCode.createSupportCode(optional_person_name).then(function(data){  
       var code = data.quick_call_token;
       
  }).catch(error => {console.log(error)});
