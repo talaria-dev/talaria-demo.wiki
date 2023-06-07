@@ -54,10 +54,10 @@ tlr.quickLinks.get().then(data => {
 To enable 3rd party website or web app for remote support using Talaria (video calling, coborwsing...), you need to add just one line of code and load one small js file:
 
 ```html
-<script src="https://cdn.talaria.solutions/client/v1/tlr-scm.min.js" data-show_widget=true></script>
+<script src="https://cdn.talaria.solutions/client/v1/tlr-scm.min.js"></script>
 ```  
 
-There are several configuration options that can be passed. In the example above, our default support widget will be shown. To see what it looks like, you can visit our [widget demo page](https://rtc.talaria.solutions/demo/widget.html). Notice the purple Talaria logo in the lower right corner of the page. If you click on it, the dialogue will open, asking you to apply a 12-digit support code. You can generate support codes from our [demo page](https://rtc.talaria.solutions/demo/). Once the code is applied, it will be saved in session storage until it expires (in 60 minutes), and the visitor will be connected to the Talaria server, ready to accept the call or corbrowsing request. Clicking on the widget again will show information about the applied code and provide an option for the code to be removed and the user will be disconnected from the Talaria server. To enable remote support cobrowsing to cover whole website or web app, the Talaria widget should be loaded on each page.
+There are several configuration options that can be passed. In the example above, our default support widget will be shown. To see what it looks like, you can visit our [widget demo page](https://rtc.talaria.solutions/demo/widget.html). Notice the purple Talaria logo in the lower right corner of the page. If you click on it, the dialogue will open, asking you to apply a 12-digit support code. You can generate support codes from our [demo page](https://rtc.talaria.solutions/demo/). Once the code is applied, it will be saved in session storage until it expires (in 60 minutes), and the visitor will be connected to the Talaria server, ready to accept the call or cobrowsing request. Clicking on the widget again will show information about the applied code and provide an option for the code to be removed, and the user will be disconnected from the Talaria server. To enable remote support cobrowsing to cover the whole website or web app, the Talaria widget should be loaded on each page.
 
 If you pass data-show_widget=false to the widget, it won't be shown, and you can apply, show info and remove the support code programmatically (see below).
 
@@ -82,7 +82,7 @@ You can load the widget code without showing the widget itself and then use our 
 ```javascript
  tlr.supportCode.open();
 ```
-If there is the code is not yet applied, or if it is expired, when you open it, the apply code screen will be shown. If the valid code is applied, it will show info about the code and the option to remove the code and disconnect.
+If there is the code is not yet applied, or if it is expired when you open it, the apply code screen will be shown. If the valid code is applied, it will show info about the code and the option to remove the code and disconnect.
 
 #### Applying the code without showing the default dialogue
 
