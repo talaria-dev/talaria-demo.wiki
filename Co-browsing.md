@@ -2,6 +2,10 @@
 
 Co-browsing, also known as collaborative browsing, is a method of synchronizing browser access across two or more devices to the same site or sites. In co-browsing, one user controls browsing, and the other user’s interface automatically follows the lead of the other party. For example, if the controlling user brings his mouse cursor over to click a link on the web page, the collaborative user’s mouse cursor will also move over to that link. Yes, it is a perfect way for the support agent to help the customer accomplish the task at hand!
 
+### IMPORTANT DISCLAIMER
+
+Co-browsing functionality is highly dependent of the website structure and code where is integrated. We cannot guarantee that it will work on any website. The main area that isn’t supported yet are the brand new browser features. As they get released and websites start implementing them, we might add support and fixes for specific cases, but in some cases those websites might not support co-browsing, at least not fully.
+
 ### How is it different from screen sharing?
 
 1. Most important - it enables remote control instead of just viewing the screen!
@@ -32,6 +36,14 @@ The client can select certain elements from being broadcasted to the agent. This
 1. By setting ```enable_cobrowsing_continuity``` to ```false``` (on both sides) prompt dialogue will be shown to the client asking if he wants to hide some elements on the screen. If the client chooses to accept, UI will be presented to the client enabling him to point on elements that need to be hidden.
 
 2. If ```enable_cobrowsing_continuity``` is set to ```true``` (default), the user will not have any UI to interact with and this functionality needs to be implemented manually. Implement this by adding the ```.rr-block``` class on an element in the DOM that needs to be hidden from the other side and that's it. Make sure to do this before the co-browsing session is started.
+
+### Remote control
+
+Co-browsing session starts in view only mode- user can show and lead the agent through the website. Agent can assume control over users page by opening menu (three dots icon next to the "Stop co-browsing"), and then clicking Remote Control button. Clicking it again, will stop remote control and return control to user. Please note, while remote control is enabled users actions on screen are not sent to agents screen, and in this mode, only agent should interact with the page.
+
+### Annotations
+
+User can use annotations feature to highlight certain areas on the screen for the agent. To enable annotations, user should click on the three dots icon on the co/browsing button ("Stop co-browsing") and then click on Annotations button. After that, user can click, hold and drag over screen to draw. Once user click the button again, annotations will be deleted and annotations mode will stop. Annotations cannot be used while remote control is enabled.
 
 ### Known issues
 
