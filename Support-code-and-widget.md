@@ -69,6 +69,14 @@ You can provide your own support widget icon and style by using data-widget_img 
 <script src="https://cdn.talaria.solutions/client/v1/tlr-scm.min.js" data-show_widget=true data-widget_img="https://mydomain.com/myimage.png"  data-widget_style="width:100px"></script>
 ``` 
 
+#### Setting the language
+
+You can set the UI language. English is the default, and in addition to English, at the moment, Serbian (code 'sr_Latn') and Norwegian (code 'no') are supported.
+
+```html
+<script src="https://cdn.talaria.solutions/client/v1/tlr-scm.min.js" data-widget_lang="no"></script>
+``` 
+
 #### Enabling support without the visible widget, using JS API
 
 You can load the widget code without showing the widget itself and then use our JS API. First, load the code on each page with data-show_widget=false option:
