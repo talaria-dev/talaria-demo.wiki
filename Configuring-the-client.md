@@ -1,8 +1,8 @@
-Configuration of the talaria client can be done using the configure method, or by passing the configuration object to the init method during the initialization. The minimal configuration necessary to be able to connect is specifying user and credentials.
+Configuration of the Talaria client can be done using the configure method, or by passing the configuration object to the init method during the initialization. The minimal configuration necessary to be able to connect is specifying the user and credentials.
 
 ### Displaying current configuration
 
-To show the current configuration you can use the config method.
+To show the current configuration, you can use the config method.
 
 ```javascript
 tlr.config();
@@ -20,13 +20,14 @@ tlr.configure({
 ```
 
 #### language
-Sets the language for the user interface. The default is English (‘en’). Currently available options are English and Serbian Latin (‘sr_Latn’).
+Sets the language for the user interface. The default is English (‘en’). Currently, available options are English, Norwegian ('no') and Serbian Latin (‘sr_Latn’).
+
 ```javascript
 tlr.configure({language:'sr_Latn'});
 ```
 
 #### i18n
-Sets the copy for the user interface. It can be used to override specific default strings, or even to add complete translation of UI in a new language. A list of all strings can be seen here: [https://github.com/talaria-dev/talaria-demo/blob/master/demo/en.js](https://github.com/talaria-dev/talaria-demo/blob/master/demo/en.js)
+Sets the copy for the user interface. It can be used to override specific default strings or add the complete translation of UI in a new language. A list of all strings can be seen here: [https://github.com/talaria-dev/talaria-demo/blob/master/demo/en.js](https://github.com/talaria-dev/talaria-demo/blob/master/demo/en.js)
 
 ```javascript
 tlr.configure({i18n:
@@ -43,7 +44,7 @@ tlr.configure({enable_file_transfer: false});
 
 #### avatar_path
 
-This is used to specify to tlr client how to map users to their avatars. You can pass the string value or function. The default value is ```null```, and in that case out fallback "user silhouette" image will be shown instead of the user's avatar.
+This is used to specify to the tlr client how to map users to their avatars. You can pass the string value or function. The default value is ```null```, and in that case out fallback "user silhouette" image will be shown instead of the user's avatar.
 
 ##### String example
 
@@ -125,8 +126,8 @@ tlr.configure({
   }
 });
 ```
-username_prefix is an optional param, and you can use it to separate your users into groups. 
-id (required) should be a unique id on the calling system of the given user. Suggested is to set it to users id on your system.
+username_prefix is an optional parameter, and you can use it to separate your users into groups. 
+id (required) should be a unique id on the calling system of the given user. Suggested is to set it to user id on your system.
 full_name (required) is a user's full name (first and last name) and it is used to display incoming caller names without requiring us to maintain a contact list or to do additional requests.
 Param email is optional, and if provided will be used for notification about conference recordings- notify the user when the recording is available.
 
