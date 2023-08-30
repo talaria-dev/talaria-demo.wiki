@@ -1,3 +1,5 @@
+**Please note that this is an advanced topic and most likely is not needed.**
+
 Talaria client loaded in the webpage must communicate with the Talaria server and Twilio's cloud (if using conferencing) in order to function. This guide lists the IP address ranges and protocols used to communicate with the Talaria server and Twilio's cloud. If necessary, use this information to configure your firewall to enable communication.
 
 ## Peer-to-peer Communication
