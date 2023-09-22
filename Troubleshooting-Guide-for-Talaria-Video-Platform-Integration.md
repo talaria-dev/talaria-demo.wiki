@@ -1,5 +1,3 @@
-# Troubleshooting Guide for Talaria Video Platform Integration
-
 ## Table of Contents
 
 - [Introduction](#introduction)
