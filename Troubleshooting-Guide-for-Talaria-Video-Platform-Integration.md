@@ -11,7 +11,7 @@
 
 ## Introduction
 
-This guide is designed for support agents assisting end-users who encounter issues with the Talaria Video Platform integration. The primary goal is to pinpoint the root cause of the issue, whether it's related to the user's environment or the Talaria Video Platform itself.
+This guide is designed for support agents assisting end-users who encounter issues with the product based on the Talaria Video Platform. The primary goal is to pinpoint the root cause of the issue, whether it's related to the user's environment, integration or the Talaria Video Platform itself.
 
 ---
 
@@ -19,7 +19,7 @@ This guide is designed for support agents assisting end-users who encounter issu
 
 Before diving into specific troubleshooting steps, ensure the following:
 
-- The end-user's device meets the minimum system requirements for video playback.
+- The end-user's device meets the minimum system requirements for video conferencing- at least 2MBps Internet connection, camera, microphone and speakers.
 - The user's browser is updated to the latest version.
 - There are no known outages or maintenance periods for the Talaria Video Platform.
 
@@ -62,7 +62,7 @@ The problem likely resides in your integration of the Talaria Video Platform. Yo
 **For Issues Reproducible on the Demo Page:**
 
 1. Document the steps to reproduce the issue.
-2. Gather any relevant screenshots or error messages.
+2. Gather any relevant screenshots or error messages. If possible, when the bug occurs, open the developer console in the browser and make a screenshot of the eventual errors.
 3. Report the bug to Talaria Support, providing all gathered information.
 
 **For Issues Related to Talaria Integration:**  
