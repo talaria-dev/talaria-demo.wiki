@@ -5,7 +5,6 @@
 - [Using the Talaria Diagnostic App](#using-the-talaria-diagnostic-app)
 - [Replicating Issues on the Talaria Demo Page](#replicating-issues-on-the-talaria-demo-page)
 - [Reporting Issues to Talaria Support](#reporting-issues-to-talaria-support)
-- [Conclusion](#conclusion)
 
 ---
 
@@ -70,6 +69,3 @@ While the primary responsibility lies with your technical team, Talaria Support 
 
 ---
 
-## Conclusion
-
-By following this guide, support agents can efficiently diagnose and address issues related to the Talaria Video Platform. Ensuring a smooth video experience is paramount, and we appreciate the collaborative effort in achieving this goal.
