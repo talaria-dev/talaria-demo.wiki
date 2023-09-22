@@ -1,12 +1,3 @@
-## Table of Contents
-
-- [Introduction](#introduction)
-- [Preliminary Checks](#preliminary-checks)
-- [Using the Talaria Diagnostic App](#using-the-talaria-diagnostic-app)
-- [Replicating Issues on the Talaria Demo Page](#replicating-issues-on-the-talaria-demo-page)
-- [Reporting Issues to Talaria Support](#reporting-issues-to-talaria-support)
-
----
 
 ## Introduction
 
