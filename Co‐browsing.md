@@ -24,7 +24,7 @@ tlr.cobrowsing.requestConnection('123-John Doe');
 
 Co-browsing continuity is the process of auto-reconnecting two sides after page refresh, network loss, or similar events. When enabled, the session will be automatically re-connected without any user action.
 
-Co-browsing continuity is enabled by default, and if you want to disable it, set ```enable_cobrowsing_continuity``` to true. Please note that this parameter needs to be set on both sides (agent and client) in order to take effect.
+Co-browsing continuity is enabled by default, and if you want to disable it, set ```enable_cobrowsing_continuity``` to false. Please note that this parameter needs to be set on both sides (agent and client) in order to take effect.
 
 ### Co-browsing continuity timeout
 
