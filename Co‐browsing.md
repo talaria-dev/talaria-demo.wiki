@@ -14,7 +14,7 @@ Co-browsing functionality is highly dependent of the website structure and code 
 4. It’s easier and simpler for the remote user since there is no browser screen access consent to go through and often confusing choice of screen/window to share.
 
 
-### 🆚 Co-browsing vs. Screen Sharing via Video Call (Talaria)
+### Co-browsing vs. Screen Sharing via Video Call (Talaria)
 
 | **Feature / Aspect**         | **Co-browsing (Talaria)**                                                                                                                                  | **Screen Sharing via Video Call**                                                                                                 |
 |------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
